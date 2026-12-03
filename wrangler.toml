@@ -1,0 +1,17 @@
+name = "congnghezeuss9"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[kv_namespaces]]
+binding = "ZEUSS_KV"
+id = "cfcc1efb1d0842f7b11dc515242f94fd"
+
+[vars]
+BETVIP_TX_URL = "https://betvip-api-txhu.adamzeus28.workers.dev"
+BETVIP_MD5_URL = "https://betvip-api-txmd5.adamzeus28.workers.dev"
+LC79_TX_URL = "https://lc79-api-txhu.adamzeus28.workers.dev"
+LC79_MD5_URL = "https://lc79-api-txmd5.adamzeus28.workers.dev"
